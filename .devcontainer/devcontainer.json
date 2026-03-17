@@ -1,10 +1,8 @@
 {
   "name": "Python 3",
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "image": "mcr.microsoft.com/vscode/devcontainers/python:0-3.10-bullseye",
   "features": {
-    "ghcr.io/devcontainers/features/python:1": {
-      "version": "3.13"
-    },
+    "azure-cli": "latest",
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
   "forwardPorts": [8000],
